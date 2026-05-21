@@ -50,6 +50,8 @@ For a Codex-focused hackathon, keep the first loop small and demonstrable:
 
 ## How To Prompt Codex
 
+**IMPORTANT:** Always use "Plan Mode" before implementing a feature (or actually any change). Extend your prompt with "Ask me many questions so we can make good choices and make a plan together."
+
 After creating a new repo from this template, use Codex to replace the scaffold
 incrementally instead of asking for one giant rewrite.
 
